@@ -1,0 +1,322 @@
+{
+ "amai-manabilang": {
+  "name": "Amai Manabilang",
+  "spot": "Coffee growers' training",
+  "caption": "Local coffee growers trained in coffee green grading, cupping and sensory evaluation in Amai Manabilang in June 2025.",
+  "photo": null,
+  "source": "https://lanaodelsur.gov.ph/%f0%9d%97%a3%f0%9d%97%9f%f0%9d%97%9a%f0%9d%97%a8-%f0%9d%97%a2%f0%9d%97%a3%f0%9d%97%94%f0%9d%97%b4-%f0%9d%97%9d%f0%9d%97%a2%f0%9d%97%9c%f0%9d%97%a1%f0%9d%97%a6-%f0%9d%97%96%f0%9d%97%a2%f0%9d%97%99/",
+  "kind": "livelihood"
+ },
+ "bacolod-kalawi": {
+  "name": "Bacolod-Kalawi",
+  "spot": "Lake Lanao",
+  "caption": "Bacolod-Kalawi is one of the municipalities surrounding Lake Lanao, and is known for balud weaving.",
+  "photo": "img/towns/bacolod-kalawi.jpg",
+  "source": "https://lanaodelsur.gov.ph/provincial-government-of-lanao-del-sur-commits-support-to-lake-lanao-conservation-research/",
+  "kind": "scenic"
+ },
+ "balabagan": {
+  "name": "Balabagan",
+  "spot": "Rabies vaccination drive",
+  "caption": "A rabies information drive and free vaccination for pet dogs and cats by the Provincial Veterinary Office in Balabagan, held for Rabies Awareness Month.",
+  "photo": "img/towns/balabagan.jpg",
+  "source": "https://lanaodelsur.gov.ph/%f0%9d%97%a3%f0%9d%97%ae%f0%9d%98%81%f0%9d%98%82%f0%9d%97%b9%f0%9d%97%bc%f0%9d%98%86-%f0%9d%97%ae%f0%9d%97%bb%f0%9d%97%b4-%f0%9d%97%9e%f0%9d%97%ae%f0%9d%97%ba%f0%9d%97%bd%f0%9d%97%ae%f0%9d%97%bb/",
+  "kind": "community"
+ },
+ "balindong": {
+  "name": "Balindong",
+  "spot": "Misty Cottage, Barangay Abaga",
+  "caption": "Misty Cottage on the slopes of Barangay Abaga, Balindong. In the late afternoon, fog rises off Lake Lanao and drifts through the cabins.",
+  "photo": "img/towns/balindong.jpg",
+  "source": "https://lanaodelsur.gov.ph/she-spent-years-writing-marawis-plans-the-tourism-page-was-always-empty/",
+  "kind": "scenic"
+ },
+ "bayang": {
+  "name": "Bayang",
+  "spot": "Bayang",
+  "caption": "Bayang is one of the 39 municipalities of Lanao del Sur.",
+  "photo": null,
+  "source": null,
+  "kind": "community"
+ },
+ "binidayan": {
+  "name": "Binidayan",
+  "spot": "Lake Lanao",
+  "caption": "Binidayan: One of the municipalities surrounding Lake Lanao, where an MSU study to conserve the lake's endemic fish has scheduled fieldwork.",
+  "photo": "img/towns/binidayan.jpg",
+  "source": "https://lanaodelsur.gov.ph/provincial-government-of-lanao-del-sur-commits-support-to-lake-lanao-conservation-research/",
+  "kind": "scenic"
+ },
+ "buadiposo-buntong": {
+  "name": "Buadiposo-Buntong",
+  "spot": "Mat weaving",
+  "caption": "Buadiposo-Buntong is known across the province for its mat weaving.",
+  "photo": null,
+  "source": "https://lanaodelsur.gov.ph/lanao-del-sur-went-from-64-poverty-to-3-heres-what-changed/",
+  "kind": "livelihood"
+ },
+ "bubong": {
+  "name": "Bubong",
+  "spot": "Rice farms of Bubong",
+  "caption": "Rice farmers from five barangays trained in PalayCheck and smart farming under the MKRA program in Barangay Bansayan, Bubong.",
+  "photo": null,
+  "source": "https://lanaodelsur.gov.ph/another-batch-of-rice-farmers-trained-on-smart-farming-under-mkra-program-in-bubong/",
+  "kind": "livelihood"
+ },
+ "butig": {
+  "name": "Butig",
+  "spot": "Rice fields of Barangay Poktan",
+  "caption": "Rice farmers in Barangay Poktan, Butig, at an MKRA rice production training.",
+  "photo": "img/towns/butig.jpg",
+  "source": "https://lanaodelsur.gov.ph/training-on-rice-production-empowers-50-farmers-in-butig/",
+  "kind": "livelihood"
+ },
+ "calanogas": {
+  "name": "Calanogas",
+  "spot": "Calanogas",
+  "caption": "Calanogas is one of the 39 municipalities of Lanao del Sur.",
+  "photo": null,
+  "source": null,
+  "kind": "community"
+ },
+ "ditsaan-ramain": {
+  "name": "Ditsaan-Ramain",
+  "spot": "Fertilizer distribution for rice farmers",
+  "caption": "A farmer carries a sack of fertilizer during a distribution for 248 validated rice farmers from 24 barangays of Ditsaan-Ramain.",
+  "photo": "img/towns/ditsaan-ramain.jpg",
+  "source": "https://lanaodelsur.gov.ph/fertilizer-distribution-for-validated-rice-farmers-of-ditsaan-ramain-marks-farmers-and-fisherfolks-month/",
+  "kind": "livelihood"
+ },
+ "ganassi": {
+  "name": "Ganassi",
+  "spot": "Lake Lanao",
+  "caption": "Ganassi: One of the municipalities surrounding Lake Lanao, where an MSU study to conserve the lake's endemic fish has scheduled fieldwork.",
+  "photo": "img/towns/ganassi.jpg",
+  "source": "https://lanaodelsur.gov.ph/provincial-government-of-lanao-del-sur-commits-support-to-lake-lanao-conservation-research/",
+  "kind": "scenic"
+ },
+ "kapai": {
+  "name": "Kapai",
+  "spot": "Kapai",
+  "caption": "Kapai is one of the 39 municipalities of Lanao del Sur.",
+  "photo": null,
+  "source": null,
+  "kind": "community"
+ },
+ "kapatagan": {
+  "name": "Kapatagan",
+  "spot": "Kapatagan",
+  "caption": "Kapatagan is one of the 39 municipalities of Lanao del Sur.",
+  "photo": null,
+  "source": null,
+  "kind": "community"
+ },
+ "lumba-bayabao": {
+  "name": "Lumba-Bayabao",
+  "spot": "Rice production training, Barangay Dialongana",
+  "caption": "Farmers at an MKRA rice production training in Barangay Dialongana, Lumba-Bayabao.",
+  "photo": "img/towns/lumba-bayabao.jpg",
+  "source": "https://lanaodelsur.gov.ph/lumba-bayabao-farmers-participate-in-rice-production-training-under-mkra/",
+  "kind": "community"
+ },
+ "lumbaca-unayan": {
+  "name": "Lumbaca-Unayan",
+  "spot": "Lumbaca-Unayan",
+  "caption": "Lumbaca-Unayan is one of the 39 municipalities of Lanao del Sur.",
+  "photo": null,
+  "source": null,
+  "kind": "community"
+ },
+ "lumbatan": {
+  "name": "Lumbatan",
+  "spot": "Lake Lanao shore",
+  "caption": "Lumbatan: One of the municipalities surrounding Lake Lanao, where an MSU study to conserve the lake's endemic fish has scheduled fieldwork.",
+  "photo": null,
+  "source": "https://lanaodelsur.gov.ph/provincial-government-of-lanao-del-sur-commits-support-to-lake-lanao-conservation-research/",
+  "kind": "scenic"
+ },
+ "lumbayanague": {
+  "name": "Lumbayanague",
+  "spot": "Lumbayanague",
+  "caption": "Lumbayanague is one of the 39 municipalities of Lanao del Sur.",
+  "photo": null,
+  "source": null,
+  "kind": "community"
+ },
+ "madalum": {
+  "name": "Madalum",
+  "spot": "Lake Lanao shore",
+  "caption": "Madalum: One of the municipalities surrounding Lake Lanao, where an MSU study to conserve the lake's endemic fish has scheduled fieldwork.",
+  "photo": null,
+  "source": "https://lanaodelsur.gov.ph/provincial-government-of-lanao-del-sur-commits-support-to-lake-lanao-conservation-research/",
+  "kind": "scenic"
+ },
+ "madamba": {
+  "name": "Madamba",
+  "spot": "The highlands of Madamba",
+  "caption": "In the cool highlands of Madamba, farmers grow the sakurab that becomes palapa, the Meranaw table's favorite relish.",
+  "photo": null,
+  "source": "https://lanaodelsur.gov.ph/palapa-from-the-highlands-of-madamba/",
+  "kind": "livelihood"
+ },
+ "maguing": {
+  "name": "Maguing",
+  "spot": "Maguing",
+  "caption": "Maguing is one of the 39 municipalities of Lanao del Sur.",
+  "photo": null,
+  "source": null,
+  "kind": "community"
+ },
+ "malabang": {
+  "name": "Malabang",
+  "spot": "Malabang",
+  "caption": "Malabang is one of the 39 municipalities of Lanao del Sur.",
+  "photo": null,
+  "source": null,
+  "kind": "community"
+ },
+ "marantao": {
+  "name": "Marantao",
+  "spot": "Lake Lanao",
+  "caption": "Marantao is one of the municipalities surrounding Lake Lanao, and its lakub containers are among the province's crafts.",
+  "photo": "img/towns/marantao.jpg",
+  "source": "https://lanaodelsur.gov.ph/provincial-government-of-lanao-del-sur-commits-support-to-lake-lanao-conservation-research/",
+  "kind": "scenic"
+ },
+ "marawi-city": {
+  "name": "Marawi City",
+  "spot": "Provincial Capitol, Marawi City",
+  "caption": "The Provincial Capitol in Marawi City, seat of the Provincial Government of Lanao del Sur.",
+  "photo": "img/towns/marawi-city.jpg",
+  "source": "https://lanaodelsur.gov.ph/wp-content/uploads/2023/11/DSC09484adasdasdsa.jpg",
+  "kind": "landmark"
+ },
+ "marogong": {
+  "name": "Marogong",
+  "spot": "Marogong",
+  "caption": "Marogong is one of the 39 municipalities of Lanao del Sur.",
+  "photo": null,
+  "source": null,
+  "kind": "community"
+ },
+ "masiu": {
+  "name": "Masiu",
+  "spot": "Fish farms of Masiu",
+  "caption": "A fish farm visited during a training for 30 Masiu fish farmers on pond management, held in Barangay Alip Lalabuan.",
+  "photo": "img/towns/masiu.jpg",
+  "source": "https://lanaodelsur.gov.ph/masiu-fish-farmers-trained-on-enhancing-fish-farm-productivity/",
+  "kind": "livelihood"
+ },
+ "mulondo": {
+  "name": "Mulondo",
+  "spot": "Mulondo",
+  "caption": "Mulondo is one of the 39 municipalities of Lanao del Sur.",
+  "photo": null,
+  "source": null,
+  "kind": "community"
+ },
+ "pagayawan": {
+  "name": "Pagayawan",
+  "spot": "Pagayawan",
+  "caption": "Pagayawan is one of the 39 municipalities of Lanao del Sur.",
+  "photo": null,
+  "source": null,
+  "kind": "community"
+ },
+ "piagapo": {
+  "name": "Piagapo",
+  "spot": "Strawberry farm, Barangay Gacap",
+  "caption": "Strawberry beds in Barangay Gacap, Piagapo, a program of the municipal government with the MSU College of Agriculture.",
+  "photo": "img/towns/piagapo.jpg",
+  "source": "https://lanaodelsur.gov.ph/the-municipal-government-of-piagapo-has-recently-harvested-strawberries-in-barangay-gacap-from-a-program-they-jointly-implemented-with-the-mindanao-state-university/",
+  "kind": "livelihood"
+ },
+ "picong": {
+  "name": "Picong",
+  "spot": "Barangay Maladig",
+  "caption": "Residents of Barangay Maladig, Picong, at a free rabies vaccination drive held by the Provincial Veterinary Office on March 12, 2025.",
+  "photo": "img/towns/picong.jpg",
+  "source": "https://lanaodelsur.gov.ph/%f0%9d%97%a3%f0%9d%97%ae%f0%9d%98%81%f0%9d%98%82%f0%9d%97%b9%f0%9d%97%bc%f0%9d%98%86-%f0%9d%97%ae%f0%9d%97%bb%f0%9d%97%b4-%f0%9d%97%a5%f0%9d%97%ae%f0%9d%97%af%f0%9d%97%b6%f0%9d%97%b2%f0%9d%98%80/",
+  "kind": "community"
+ },
+ "poona-bayabao": {
+  "name": "Poona Bayabao",
+  "spot": "Poona Bayabao",
+  "caption": "Poona Bayabao is one of the 39 municipalities of Lanao del Sur.",
+  "photo": null,
+  "source": null,
+  "kind": "community"
+ },
+ "pualas": {
+  "name": "Pualas",
+  "spot": "Landap weaving",
+  "caption": "Pualas is known across the province for landap weaving.",
+  "photo": null,
+  "source": "https://lanaodelsur.gov.ph/lanao-del-sur-went-from-64-poverty-to-3-heres-what-changed/",
+  "kind": "livelihood"
+ },
+ "saguiaran": {
+  "name": "Saguiaran",
+  "spot": "Saguiaran",
+  "caption": "Saguiaran is one of the 39 municipalities of Lanao del Sur.",
+  "photo": null,
+  "source": null,
+  "kind": "community"
+ },
+ "sultan-dumalondong": {
+  "name": "Sultan Dumalondong",
+  "spot": "Sultan Dumalondong",
+  "caption": "Sultan Dumalondong is one of the 39 municipalities of Lanao del Sur.",
+  "photo": null,
+  "source": null,
+  "kind": "community"
+ },
+ "tagoloan-ii": {
+  "name": "Tagoloan II",
+  "spot": "Tagoloan II",
+  "caption": "Tagoloan II is one of the 39 municipalities of Lanao del Sur.",
+  "photo": null,
+  "source": null,
+  "kind": "community"
+ },
+ "tamparan": {
+  "name": "Tamparan",
+  "spot": "Fertilizer distribution for Tamparan farmers",
+  "caption": "Rice farmers from six barangays of Tamparan gather for a fertilizer distribution under the MKRA program.",
+  "photo": "img/towns/tamparan.jpg",
+  "source": "https://lanaodelsur.gov.ph/%f0%9d%97%99%f0%9d%97%98%f0%9d%97%a5%f0%9d%97%a7%f0%9d%97%9c%f0%9d%97%9f%f0%9d%97%9c%f0%9d%97%ad%f0%9d%97%98%f0%9d%97%a5-%f0%9d%97%a6%f0%9d%97%a8%f0%9d%97%a3%f0%9d%97%a3%f0%9d%97%a2%f0%9d%97%a5/",
+  "kind": "community"
+ },
+ "taraka": {
+  "name": "Taraka",
+  "spot": "Modern Rice Production Techno-Demo Farm",
+  "caption": "The Modern Rice Production Technology Demonstration Farm in Taraka, worked by the Taraka Modern Farmers Producer Cooperative.",
+  "photo": "img/towns/taraka.jpg",
+  "source": "https://lanaodelsur.gov.ph/%f0%9d%97%a6%f0%9d%97%a8%f0%9d%97%96%f0%9d%97%96%f0%9d%97%98%f0%9d%97%a6%f0%9d%97%a6-%f0%9d%97%9c%f0%9d%97%a1-%f0%9d%97%a7%f0%9d%97%9b%f0%9d%97%98-%f0%9d%97%99%f0%9d%97%9c%f0%9d%97%98%f0%9d%97%9f/",
+  "kind": "livelihood"
+ },
+ "tubaran": {
+  "name": "Tubaran",
+  "spot": "Tubaran",
+  "caption": "Tubaran is one of the 39 municipalities of Lanao del Sur.",
+  "photo": null,
+  "source": null,
+  "kind": "community"
+ },
+ "tugaya": {
+  "name": "Tugaya",
+  "spot": "Lantong Pangcoga's woodcarving workshop",
+  "caption": "A carver at Lantong Pangcoga's workshop in Tugaya, on the western shore of Lake Lanao, where okir is traced and carved into wood.",
+  "photo": "img/towns/tugaya.jpg",
+  "source": "https://lanaodelsur.gov.ph/lanao-del-sur-went-from-64-poverty-to-3-heres-what-changed/",
+  "kind": "livelihood"
+ },
+ "wao": {
+  "name": "Wao",
+  "spot": "The cool mountain town of Wao",
+  "caption": "Wao welcomed 135,551 visitors in 2025, second only to Butig, for its cool mountain climate and its inns and resorts.",
+  "photo": null,
+  "source": "https://lanaodelsur.gov.ph/we-no-longer-hesitate-when-asked-where-we-come-from/",
+  "kind": "scenic"
+ }
+}

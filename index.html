@@ -1,0 +1,679 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SOAR Lanao del Sur · Provincial Government of Lanao del Sur</title>
+  <meta name="description" content="Official website concept for the Provincial Government of Lanao del Sur. Uniting for Progress, Serving with Pride.">
+  <meta name="theme-color" content="#0B0B0F">
+  <link rel="icon" href="img/seal.png">
+  <script>
+    document.documentElement.classList.add('js');
+    /* Failsafe: never leave the preloader up if a script fails */
+    setTimeout(function () { document.documentElement.classList.add('pl-failsafe'); }, 8000);
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Montserrat:ital,wght@0,300..900;1,500..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=5">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <!-- SVG icon sprite -->
+  <svg class="sprite" aria-hidden="true" focusable="false">
+    <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M12 21v-9"/><path d="M12 12c0-4 3-7 8-7 0 4-3 7-8 7z"/><path d="M12 14c0-3-2.5-5.5-7-5.5 0 3 2.5 5.5 7 5.5z"/></symbol>
+    <symbol id="i-health" viewBox="0 0 24 24"><path d="M12 20.5s-7.5-4.6-7.5-10.4A4.1 4.1 0 0 1 12 7.6a4.1 4.1 0 0 1 7.5 2.5c0 5.8-7.5 10.4-7.5 10.4z"/><path d="M12 10.2v5M9.5 12.7h5"/></symbol>
+    <symbol id="i-paw" viewBox="0 0 24 24"><circle cx="6.5" cy="10" r="1.8"/><circle cx="10" cy="6.5" r="1.8"/><circle cx="14.5" cy="6.5" r="1.8"/><circle cx="18" cy="10" r="1.8"/><path d="M12 12c-3 0-5.5 3.2-5.5 5.4 0 1.6 1.3 2.6 3 2.6 1 0 1.6-.5 2.5-.5s1.5.5 2.5.5c1.7 0 3-1 3-2.6 0-2.2-2.5-5.4-5.5-5.4z"/></symbol>
+    <symbol id="i-scissors" viewBox="0 0 24 24"><circle cx="6" cy="7" r="2.6"/><circle cx="6" cy="17" r="2.6"/><path d="M8.3 8.4 20 18M8.3 15.6 20 6"/></symbol>
+    <symbol id="i-coop" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.4"/><path d="M3.5 19.5c.6-3.2 2.8-5.2 5.5-5.2s4.9 2 5.5 5.2"/><path d="M14.8 14.4c2.6-.4 4.9 1.1 5.7 4.3"/></symbol>
+    <symbol id="i-siren" viewBox="0 0 24 24"><path d="M6.5 18v-5a5.5 5.5 0 0 1 11 0v5"/><path d="M4.5 18h15v3h-15z"/><path d="M12 2.8v2.4M4.3 6.1l1.6 1.6M19.7 6.1l-1.6 1.6"/><path d="M10 13.5a2 2 0 0 1 2-2"/></symbol>
+    <symbol id="i-care" viewBox="0 0 24 24"><path d="M12 11.6s-3.6-2.2-3.6-4.9A2 2 0 0 1 12 5.6a2 2 0 0 1 3.6 1.1c0 2.7-3.6 4.9-3.6 4.9z"/><path d="M2.5 14.5h3.2l4.6 1.4a1.5 1.5 0 0 1-.4 2.9H7.6"/><path d="M5.7 20.5h7.1l7.2-4.1a1.6 1.6 0 0 0-1.6-2.7l-4.3 1.9"/></symbol>
+    <symbol id="i-capitol" viewBox="0 0 24 24"><path d="M3 21h18M5 21V10l7-5.5 7 5.5v11"/><path d="M9.5 21v-5.5h5V21M8.5 12h.01M12 12h.01M15.5 12h.01"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M7 17 17 7M8.5 7H17v8.5"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 2.5l2.2 7.3 7.3 2.2-7.3 2.2L12 21.5l-2.2-7.3L2.5 12l7.3-2.2z"/></symbol>
+  </svg>
+
+  <!-- Preloader: years count 1959 to 2026 while SOAR stripes weave in -->
+  <div class="preloader" aria-hidden="true">
+    <div class="preloader__stripes">
+      <span class="preloader__stripe" style="--c:#0C489C"></span>
+      <span class="preloader__stripe" style="--c:#0C789C"></span>
+      <span class="preloader__stripe" style="--c:#E46024"></span>
+      <span class="preloader__stripe" style="--c:#F0A83C"></span>
+      <span class="preloader__stripe" style="--c:#B41830"></span>
+      <span class="preloader__stripe" style="--c:#901824"></span>
+    </div>
+    <div class="preloader__center">
+      <p class="preloader__label">Province of Lanao del Sur</p>
+      <p class="preloader__num">1959</p>
+      <p class="preloader__label">Est. 1959 <span>✦</span> SOAR</p>
+    </div>
+  </div>
+
+  <div class="bgfx" aria-hidden="true"></div>
+  <div class="progress" aria-hidden="true"><i></i></div>
+
+  <header class="site-header">
+    <div class="govph">
+      <a class="govph__brand" href="https://www.gov.ph" rel="noopener">GOVPH</a>
+      <span class="govph__text">Republic of the Philippines</span>
+      <span class="govph__sep" aria-hidden="true">·</span>
+      <span class="govph__text govph__text--hide-sm">Official website of the Provincial Government of Lanao del Sur</span>
+      <a class="govph__link" href="https://www.gov.ph" rel="noopener">gov.ph</a>
+    </div>
+    <nav class="nav" aria-label="Primary">
+      <a class="nav__logo" href="#top" aria-label="Lanao del Sur, back to top">
+        <img src="img/seal.png" alt="" width="40" height="40">
+        <span><b>Lanao del Sur</b><small>Provincial Government</small></span>
+      </a>
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-menu">
+        <span class="nav__toggle-label">Menu</span><span class="nav__burger" aria-hidden="true"><i></i><i></i></span>
+      </button>
+      <ul class="nav__menu" id="nav-menu">
+        <li><a href="#works">Faces &amp; Works</a></li>
+        <li><a href="#impact">Impact</a></li>
+        <li><a href="#awards">Awards</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#culture">Culture</a></li>
+        <li><a href="#towns">40 Towns</a></li>
+        <li><a class="nav__cta" href="#contact" data-magnetic="0.3">Reach out</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ HERO: particle Sarimanok ============ -->
+    <section id="top" class="hero sec" data-bg="#0B0B0F" data-accent="#F0A83C" data-cursor="Click ✦" style="--bg:#0B0B0F" aria-labelledby="hero-title">
+      <canvas class="hero__canvas" aria-hidden="true"></canvas>
+      <div class="hero__stage" aria-hidden="true">
+        <img class="hero__fallback" src="img/soar-wordmark.png" alt="" width="1920" height="645" loading="lazy">
+      </div>
+      <div class="hero__copy">
+        <h1 id="hero-title" class="hero__title">Lanao del Sur</h1>
+        <p class="hero__tag">Uniting for Progress, Serving with Pride.</p>
+      </div>
+      <div class="hero__meta mono">
+        <div><span class="dim">Provincial Government</span><br>Est. 1959 · BARMM</div>
+        <div><span class="dim">Seat of government</span><br>New Capitol Complex, Marawi City</div>
+        <div class="status"><span class="dim">Marawi City <time data-clock>--:--:--</time> PHT</span><br><span class="status__dot"></span><span data-open-status>Mon–Fri, 8am–5pm</span></div>
+        <div class="hero__controls" role="group" aria-label="Particle hero controls">
+          <button type="button" class="chip is-on" data-shape="A" aria-pressed="true">SOAR</button>
+          <button type="button" class="chip" data-shape="B" aria-pressed="false">Sarimanok</button>
+          <button type="button" class="chip chip--burst" data-burst>Celebrate ✦</button>
+          <span class="hero__hint dim">Move to scatter · click to celebrate</span>
+        </div>
+      </div>
+      <a class="hero__scroll mono" href="#about" data-magnetic="0.4"><span>Scroll to soar</span> <i aria-hidden="true">↓</i></a>
+    </section>
+
+    <div class="ribbon ribbon--tilt" aria-hidden="true">
+      <div class="ribbon__track" data-tapestry="amber"></div>
+    </div>
+
+    <!-- ============ ABOUT / MANIFESTO ============ -->
+    <section id="about" class="about sec" data-bg="#0C489C" data-accent="#F0A83C" style="--bg:#0C489C" aria-labelledby="about-title">
+      <div class="wrap">
+        <h2 id="about-title" class="sr-only">Who we are</h2>
+        <p class="statement" data-words>Home of Lake Lanao, the Darangen and the Sarimanok. Thirty-nine municipalities and Marawi City, 1,159 barangays, one province: uniting for progress, serving with pride.</p>
+        <div class="about__grid">
+          <img class="about__seal" src="img/seal.png" alt="Official seal of the Province of Lanao del Sur, 1959" width="512" height="512" loading="lazy">
+          <div class="about__col" data-reveal>
+            <h3 class="mono">Vision 2040</h3>
+            <p>A green and bountiful Lanao del Sur, home to a vibrant, progressive, equitable and prosperous economy that preserves its unique culture and ecology, with good governance in line with Islamic values.</p>
+          </div>
+          <div class="about__col" data-reveal>
+            <h3 class="mono">Seat of government</h3>
+            <p>New Capitol Complex, Marawi City. Open Monday to Friday, 8am to 5pm.</p>
+          </div>
+          <div class="about__col" data-reveal>
+            <h3 class="mono">Region</h3>
+            <p>Bangsamoro Autonomous Region in Muslim Mindanao (BARMM). Two congressional districts.</p>
+          </div>
+        </div>
+        <div class="about__ctas">
+          <a class="pill" href="#works" data-magnetic><span>Meet the leaders</span><svg class="ico"><use href="#i-arrow"/></svg></a>
+          <a class="pill pill--ghost" href="#services" data-magnetic><span>Find a service</span><svg class="ico"><use href="#i-arrow"/></svg></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FACES & WORKS: pinned horizontal gallery ============ -->
+    <section id="works" class="works sec" data-bg="#0C789C" data-accent="#F0A83C" style="--bg:#0C789C" aria-labelledby="works-title">
+      <div class="works__pin">
+        <div class="works__head">
+          <div>
+            <h2 id="works-title" class="h2" data-split>The faces. The works.</h2>
+          </div>
+          <ol class="chapters mono" aria-label="Chapters">
+            <li><button type="button" data-chap-link="leaders" class="is-active">Leaders</button></li>
+            <li><button type="button" data-chap-link="peace">Peace</button></li>
+            <li><button type="button" data-chap-link="health">Health</button></li>
+            <li><button type="button" data-chap-link="agriculture">Agriculture</button></li>
+            <li><button type="button" data-chap-link="resilience">Resilience</button></li>
+            <li><button type="button" data-chap-link="culture">Culture</button></li>
+            <li><button type="button" data-chap-link="connectivity">Connectivity</button></li>
+            <li><button type="button" data-chap-link="infrastructure">Infrastructure</button></li>
+          </ol>
+        </div>
+
+        <div class="works__viewport">
+          <ul class="works__track">
+            <li class="card card--leader card--gov" data-chapter="leaders" data-tilt data-cursor="Governor">
+              <article class="card__inner">
+                <div class="card__media card__media--gov"><img src="img/governor-portrait-smile.jpg" alt="Governor Mamintal Adiong Jr. smiling, arms crossed" width="1280" height="854"></div>
+                <div class="card__shade"></div>
+                <div class="card__body">
+                  <h3 class="card__name">Gov. Dr. Mamintal <em>“Bombit”</em> Alonto Adiong Jr.</h3>
+                </div>
+                <span class="card__glare" aria-hidden="true"></span>
+              </article>
+            </li>
+
+            <li class="card card--quote" data-chapter="leaders" data-tilt>
+              <article class="card__inner">
+                <span class="card__quote-mark" aria-hidden="true">“</span>
+                <blockquote class="card__quote">
+                  <p>If we make these steps together, we will make Lanao del Sur so much better—much, much better.</p>
+                </blockquote>
+                <p class="card__cite mono">Gov. Mamintal Alonto Adiong Jr.</p>
+                <span class="card__glare" aria-hidden="true"></span>
+              </article>
+            </li>
+
+            <li class="card card--leader card--chart" data-chapter="leaders" data-tilt data-cursor="Vice Gov.">
+              <article class="card__inner">
+                <div class="card__media card__media--contain"><img src="img/sp-officials-2026.png" alt="Chart of the elected officials of the Sangguniang Panlalawigan of Lanao del Sur, 2026, led by the Presiding Officer" width="1024" height="768"></div>
+                <div class="card__body card__body--solid">
+                  <h3 class="card__name card__name--md">Vice Gov. Mohammad Khalid Raki-in Adiong <small>Presiding Officer, Sangguniang Panlalawigan</small></h3>
+                </div>
+                <span class="card__glare" aria-hidden="true"></span>
+              </article>
+            </li>
+
+            <li class="card card--leader" data-chapter="leaders" data-tilt data-cursor="Leaders">
+              <article class="card__inner">
+                <div class="card__media card__media--duo"><img src="img/hero-governor-capitol.jpg" alt="1st District Representative Zia Alonto Adiong and Governor Adiong standing in front of the provincial capitol" width="1920" height="960" loading="lazy" decoding="async"></div>
+                <div class="card__shade"></div>
+                <div class="card__body">
+                  <h3 class="card__name card__name--md">Rep. Zia Alonto Adiong <small>1st District</small> &amp; Gov. Adiong</h3>
+                </div>
+                <span class="card__glare" aria-hidden="true"></span>
+              </article>
+            </li>
+
+            <li class="card card--work" data-chapter="peace" data-tilt data-cursor="Peace" style="--card:#0B0B0F">
+              <article class="card__inner">
+                <div class="card__media"><img src="img/women-speaker.jpg" alt="Participants of a provincial public consultation on a proposed ordinance on customary dispute resolution, posed in a session hall" width="1920" height="1080" loading="lazy" decoding="async" style="object-position:55% 45%"></div>
+                <div class="card__body card__body--solid">
+                  <h3 class="card__title">Feuds settled. Covenants kept.</h3>
+                  <p class="card__text">Rido (clan feud) settlements in Tamparan and Buadiposo-Buntong, a peace covenant for the 2025 elections, and E-CLIP reintegration.</p>
+                </div>
+                <span class="card__glare" aria-hidden="true"></span>
+              </article>
+            </li>
+
+            <li class="card card--work card--type" data-chapter="health" data-tilt data-cursor="Health" style="--card:#B41830">
+              <article class="card__inner">
+                <div class="card__media card__media--type" aria-hidden="true">
+                  <svg class="ico card__bigico"><use href="#i-health"/></svg>
+                  <span class="card__bignum">100</span>
+                  <span class="card__bigsub mono">day program</span>
+                </div>
+                <div class="card__body card__body--solid">
+                  <h3 class="card__title">Care, closer to home.</h3>
+                  <p class="card__text">Free medicines, dentures and a blood drive in the governor's 100-day program, a Hajj medical team, and a solar-powered Provincial Infirmary with UNDP.</p>
+                </div>
+                <span class="card__glare" aria-hidden="true"></span>
+              </article>
+            </li>
+
+            <li class="card card--work" data-chapter="agriculture" data-tilt data-cursor="Agriculture" style="--card:#0C489C">
+              <article class="card__inner">
+                <div class="card__media"><img src="img/community-elders.jpg" alt="Farmers in MKRA shirts holding training certificates behind an Office of the Provincial Agriculturist banner in Lumba-Bayabao" width="1920" height="1440" loading="lazy" decoding="async" style="object-position:50% 72%"></div>
+                <div class="card__body card__body--solid">
+                  <h3 class="card__title">From seed to harvest.</h3>
+                  <p class="card__text">Rice production training under MKRA in Butig, Ditsaan-Ramain and Taraka, fertilizer distribution, tilapia farming in Masiu, and strawberries in Piagapo with MSU.</p>
+                </div>
+                <span class="card__glare" aria-hidden="true"></span>
+              </article>
+            </li>
+
+            <li class="card card--work card--ink" data-chapter="resilience" data-tilt data-cursor="Resilience" style="--card:#E46024">
+              <article class="card__inner">
+                <div class="card__media"><img src="img/earthquake-drill.jpg" alt="Provincial police, army and environment officials at an inter-agency task force meeting" width="1920" height="1084" loading="lazy" decoding="async" style="object-position:50% 40%"></div>
+                <div class="card__body card__body--solid">
+                  <h3 class="card__title">Ready before the ground shakes.</h3>
+                  <p class="card__text">Rescue vehicles turned over to LGUs, PDRRMO earthquake response, and simultaneous earthquake drills.</p>
+                </div>
+                <span class="card__glare" aria-hidden="true"></span>
+              </article>
+            </li>
+
+            <li class="card card--work" data-chapter="culture" data-tilt data-cursor="Culture" style="--card:#901824">
+              <article class="card__inner">
+                <div class="card__media card__media--black"><img src="img/photo-contest.jpg" alt="Key visual of the provincial photography contest: a camera lens bearing the Provincial Tourism Office seal, framed by photos of falls, a mosque and the highlands" width="1920" height="1159" loading="lazy" decoding="async" style="object-position:50% 50%"></div>
+                <div class="card__body card__body--solid">
+                  <h3 class="card__title">A living heritage, on show.</h3>
+                  <p class="card__text">The Sarimanok Festival, Pakaradyaan o Sarimanok for the 66th Araw ng Lanao del Sur, the woodcarvers of Tugaya, and the Ranaw Photography Contest.</p>
+                </div>
+                <span class="card__glare" aria-hidden="true"></span>
+              </article>
+            </li>
+
+            <li class="card card--work card--ink" data-chapter="connectivity" data-tilt data-cursor="Connectivity" style="--card:#F0A83C">
+              <article class="card__inner">
+                <div class="card__media"><img src="img/marawi-connect.jpg" alt="Officials cutting the ribbon at the Marawi Connect grand opening" width="1920" height="1080" loading="lazy" decoding="async" style="object-position:52% 30%"></div>
+                <div class="card__body card__body--solid">
+                  <h3 class="card__title">Marawi, online.</h3>
+                  <p class="card__text">The Marawi Connect grand opening, the PTV Marawi regional center, and a PLDT/Smart partnership.</p>
+                </div>
+                <span class="card__glare" aria-hidden="true"></span>
+              </article>
+            </li>
+
+            <li class="card card--work" data-chapter="infrastructure" data-tilt data-cursor="Infrastructure" style="--card:#0B0B0F">
+              <article class="card__inner">
+                <div class="card__media"><img src="img/ribbon-cutting.jpg" alt="Officials cutting a gold ribbon at the glass doors of a new provincial building" width="1920" height="1281" loading="lazy" decoding="async" style="object-position:60% 30%"></div>
+                <div class="card__body card__body--solid">
+                  <h3 class="card__title">Built for public service.</h3>
+                  <p class="card__text">The new PGSO building, the capitol elevator, and a training center.</p>
+                </div>
+                <span class="card__glare" aria-hidden="true"></span>
+              </article>
+            </li>
+
+            <li class="card card--end">
+              <div class="card__inner">
+                <p class="card__end-title">Every program,<br>one province.</p>
+                <a class="pill pill--light" href="#services" data-magnetic><span>Use a service</span><svg class="ico"><use href="#i-arrow"/></svg></a>
+              </div>
+            </li>
+          </ul>
+        </div>
+        <div class="works__bar" aria-hidden="true"><i></i></div>
+      </div>
+    </section>
+
+    <!-- ============ IMPACT ============ -->
+    <section id="impact" class="impact sec" data-bg="#0B0B0F" data-accent="#B41830" style="--bg:#0B0B0F" aria-labelledby="impact-title">
+      <div class="impact__pin">
+        <h2 id="impact-title" class="sr-only">Impact in numbers</h2>
+        <p class="sr-only">Poverty incidence among families fell from 64.2% in 2018 to 3.2% in 2025, according to the Philippine Statistics Authority.</p>
+        <div class="impact__morph" aria-hidden="true">
+          <span class="impact__year mono">2018</span>
+          <span class="impact__num impact__from">64.2%</span>
+          <span class="impact__arrow">→</span>
+          <span class="impact__num impact__to">3.2%</span>
+        </div>
+        <div class="impact__meter" aria-hidden="true"><i></i></div>
+        <p class="impact__caption">Families below the poverty line, 2018 → 2025 <span class="mono">(PSA)</span></p>
+      </div>
+      <div class="wrap impact__stats">
+        <div class="stat" data-reveal>
+          <p class="stat__num"><span data-count="683118">683,118</span></p>
+          <p class="stat__label">visitors in 2025</p>
+          <p class="stat__sub mono"><span data-count="112.87" data-dec="2" data-pre="+" data-suf="%">+112.87%</span> vs 2024</p>
+        </div>
+        <div class="stat" data-reveal>
+          <p class="stat__num"><span data-count="1159">1,159</span></p>
+          <p class="stat__label">barangays</p>
+          <p class="stat__sub mono">across the province</p>
+        </div>
+        <div class="stat" data-reveal>
+          <p class="stat__num"><span data-count="40">40</span></p>
+          <p class="stat__label">LGUs</p>
+          <p class="stat__sub mono">39 municipalities + Marawi City</p>
+        </div>
+        <div class="stat" data-reveal>
+          <p class="stat__num"><span data-count="2">2</span></p>
+          <p class="stat__label">congressional districts</p>
+          <p class="stat__sub mono">one Sangguniang Panlalawigan</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ AWARDS: fanned card deck ============ -->
+    <section id="awards" class="awards sec sec--dark-ink" data-bg="#E46024" data-accent="#0B0B0F" style="--bg:#E46024" aria-labelledby="awards-title">
+      <div class="awards__pin">
+        <div class="wrap awards__head">
+          <h2 id="awards-title" class="h2" data-split>A winning hand.</h2>
+          <p class="awards__hint mono">Hover or tap a card to flip it</p>
+        </div>
+        <ul class="awards__deck">
+          <li class="award" style="--a:#0C489C"><div class="award__lift"><button type="button" class="award__inner" aria-pressed="false" data-cursor="Flip">
+            <span class="award__face award__front"><span class="award__year">2025</span><span class="award__title">Gusi Peace Prize International</span><svg class="ico award__star" aria-hidden="true"><use href="#i-star"/></svg></span>
+            <span class="award__face award__back"><span class="award__top mono"><span>2025</span><span>Laureate</span></span><span class="award__detail">Gov. Adiong was named one of two Filipino laureates of the Gusi Peace Prize International.</span></span>
+          </button></div></li>
+          <li class="award" style="--a:#0C789C"><div class="award__lift"><button type="button" class="award__inner" aria-pressed="false" data-cursor="Flip">
+            <span class="award__face award__front"><span class="award__year">2025</span><span class="award__title">Best E-CLIP Committee in BARMM</span><svg class="ico award__star" aria-hidden="true"><use href="#i-star"/></svg></span>
+            <span class="award__face award__back"><span class="award__top mono"><span>2025</span><span>BARMM</span></span><span class="award__detail">Recognized as the best E-CLIP Committee in the region for reintegration and peacebuilding.</span></span>
+          </button></div></li>
+          <li class="award" style="--a:#F0A83C"><div class="award__lift"><button type="button" class="award__inner" aria-pressed="false" data-cursor="Flip">
+            <span class="award__face award__front"><span class="award__year">2025</span><span class="award__title">Overall Champion, 4-H Regional Youth Camp</span><svg class="ico award__star" aria-hidden="true"><use href="#i-star"/></svg></span>
+            <span class="award__face award__back"><span class="award__top mono"><span>2025</span><span>BARMM</span></span><span class="award__detail">Lanao del Sur Youth were named Overall Champion at the 4-H Regional Youth Camp, BARMM.</span></span>
+          </button></div></li>
+          <li class="award" style="--a:#B41830"><div class="award__lift"><button type="button" class="award__inner" aria-pressed="false" data-cursor="Flip">
+            <span class="award__face award__front"><span class="award__year">2023</span><span class="award__title">RPMD Top Performing Governors</span><svg class="ico award__star" aria-hidden="true"><use href="#i-star"/></svg></span>
+            <span class="award__face award__back"><span class="award__top mono"><span>2023</span><span>Nationwide</span></span><span class="award__detail">Ranked 10th nationwide in job performance rating among governors.</span></span>
+          </button></div></li>
+          <li class="award" style="--a:#901824"><div class="award__lift"><button type="button" class="award__inner" aria-pressed="false" data-cursor="Flip">
+            <span class="award__face award__front"><span class="award__year">2023</span><span class="award__title">BARMM LoGFA Award</span><svg class="ico award__star" aria-hidden="true"><use href="#i-star"/></svg></span>
+            <span class="award__face award__back"><span class="award__top mono"><span>2023</span><span>IDEAL level</span></span><span class="award__detail">Recognized at the IDEAL level of LGU functionality.</span></span>
+          </button></div></li>
+          <li class="award" style="--a:#0B0B0F"><div class="award__lift"><button type="button" class="award__inner" aria-pressed="false" data-cursor="Flip">
+            <span class="award__face award__front"><span class="award__year">2022</span><span class="award__title">PRIME-HRM Maturity Level 2</span><svg class="ico award__star" aria-hidden="true"><use href="#i-star"/></svg></span>
+            <span class="award__face award__back"><span class="award__top mono"><span>2022</span><span>Civil service</span></span><span class="award__detail">Maturity Level 2 in Learning &amp; Development and in Rewards &amp; Recognition.</span></span>
+          </button></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ SERVICES: bento ============ -->
+    <section id="services" class="services sec sec--dark-ink" data-bg="#F0A83C" data-accent="#0C489C" style="--bg:#F0A83C" aria-labelledby="services-title">
+      <div class="wrap">
+        <div class="services__head">
+          <h2 id="services-title" class="h2" data-split>What can the Capitol do for you today?</h2>
+          <p class="services__intro" data-reveal>Pick an office. Every tile lists what you can ask for, and how to reach out.</p>
+        </div>
+
+        <div class="bento">
+          <div class="bento__row">
+            <article class="tile" style="--tile:#0C789C">
+              <svg class="ico tile__ico" aria-hidden="true"><use href="#i-sprout"/></svg>
+              <h3 class="tile__name">Agriculture</h3>
+              <ul class="tile__list"><li>Seeds, seedlings and fertilizer</li><li>Crop trainings</li><li>Technical help for farmers</li><li>Farm machinery rental</li></ul>
+              <a class="tile__cta" href="mailto:plgu.lds@gmail.com?subject=OPAG%20(Agriculture)%20service%20inquiry">Ask OPAG <svg class="ico"><use href="#i-arrow"/></svg></a>
+            </article>
+            <article class="tile" style="--tile:#B41830">
+              <svg class="ico tile__ico" aria-hidden="true"><use href="#i-health"/></svg>
+              <h3 class="tile__name">Health</h3>
+              <ul class="tile__list"><li>Consultations for adults and kids</li><li>Free medicines</li><li>Dental services</li><li>Medical certificates</li><li>Optical services</li><li>Medical and dental missions</li><li>Vaccines</li></ul>
+              <a class="tile__cta" href="mailto:plgu.lds@gmail.com?subject=PHO%20(Health)%20service%20inquiry">Ask PHO <svg class="ico"><use href="#i-arrow"/></svg></a>
+            </article>
+            <article class="tile" style="--tile:#901824">
+              <svg class="ico tile__ico" aria-hidden="true"><use href="#i-paw"/></svg>
+              <h3 class="tile__name">Veterinary</h3>
+              <ul class="tile__list"><li>Deworming</li><li>Livestock treatment</li><li>Rabies vaccination</li></ul>
+              <a class="tile__cta" href="mailto:plgu.lds@gmail.com?subject=PVO%20(Veterinary)%20service%20inquiry">Ask PVO <svg class="ico"><use href="#i-arrow"/></svg></a>
+            </article>
+          </div>
+          <div class="bento__row">
+            <article class="tile tile--ink" style="--tile:#E46024">
+              <svg class="ico tile__ico" aria-hidden="true"><use href="#i-scissors"/></svg>
+              <h3 class="tile__name">Livelihood</h3>
+              <ul class="tile__list"><li>Free training in dressmaking</li><li>Curtain making</li><li>Bag making</li><li>Cookery</li></ul>
+              <a class="tile__cta" href="mailto:plgu.lds@gmail.com?subject=PTLDC%20(Livelihood%20training)%20inquiry">Ask PTLDC <svg class="ico"><use href="#i-arrow"/></svg></a>
+            </article>
+            <article class="tile" style="--tile:#0C489C">
+              <svg class="ico tile__ico" aria-hidden="true"><use href="#i-coop"/></svg>
+              <h3 class="tile__name">Cooperatives</h3>
+              <ul class="tile__list"><li>Cooperative development</li><li>Registration help</li></ul>
+              <a class="tile__cta" href="mailto:plgu.lds@gmail.com?subject=PCO%20(Cooperatives)%20inquiry">Ask PCO <svg class="ico"><use href="#i-arrow"/></svg></a>
+            </article>
+            <article class="tile" style="--tile:#0B0B0F">
+              <svg class="ico tile__ico" aria-hidden="true"><use href="#i-siren"/></svg>
+              <h3 class="tile__name">Disaster response</h3>
+              <ul class="tile__list"><li>Emergency response</li><li>Disaster preparedness</li></ul>
+              <a class="tile__cta" href="tel:+639079551205">Call the Capitol <svg class="ico"><use href="#i-arrow"/></svg></a>
+            </article>
+            <article class="tile tile--light" style="--tile:#FFF6E8">
+              <svg class="ico tile__ico" aria-hidden="true"><use href="#i-care"/></svg>
+              <h3 class="tile__name">Social welfare</h3>
+              <ul class="tile__list"><li>Relief</li><li>Aid</li></ul>
+              <a class="tile__cta" href="mailto:plgu.lds@gmail.com?subject=PSWDO%20(Social%20welfare)%20inquiry">Ask PSWDO <svg class="ico"><use href="#i-arrow"/></svg></a>
+            </article>
+          </div>
+          <div class="bento__row">
+            <article class="tile tile--offices" style="--tile:#0B0B0F">
+              <svg class="ico tile__ico" aria-hidden="true"><use href="#i-capitol"/></svg>
+              <h3 class="tile__name">Every capitol office</h3>
+              <ul class="tile__chips mono">
+                <li>PGO</li><li>SP</li><li>PAO</li><li>PHRMO</li><li>PGSO</li><li>PPDO</li><li>PBO</li><li>Accounting</li><li>Treasurer</li><li>Assessor</li><li>Legal</li><li>Engineering</li><li>Architect</li><li>OPAG</li><li>PVO</li><li>PENRO</li><li>PHO</li><li>PSWDO</li><li>PDRRMO</li><li>PCO</li><li>PIO</li><li>PICTO</li><li>PTCAO</li><li>Ranaw Youth Dev't Office</li><li>Lanao People's Park &amp; Library</li><li>Peace &amp; Development Office</li><li>Security Force</li><li>Warden</li><li>Internal Audit</li><li>PTLDC</li>
+              </ul>
+            </article>
+            <article class="tile tile--hours tile--light" style="--tile:#FFF6E8">
+              <h3 class="tile__name">New Capitol Complex, Marawi City</h3>
+              <p class="tile__hours">Mon–Fri<br><b>8am–5pm</b></p>
+              <p class="status mono"><span class="status__dot"></span><span data-open-status>Mon–Fri, 8am–5pm</span></p>
+              <a class="tile__cta" href="#contact">All contacts <svg class="ico"><use href="#i-arrow"/></svg></a>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CULTURE ============ -->
+    <section id="culture" class="culture sec" data-bg="#B41830" data-accent="#F0A83C" style="--bg:#B41830" aria-labelledby="culture-title">
+      <div class="wrap">
+        <h2 id="culture-title" class="h2" data-split>Older than the map. Louder than the gongs.</h2>
+      </div>
+
+      <div class="kinetic" aria-hidden="true">
+        <p class="kinetic__row" data-dir="-1">DARANGEN <span>✦</span> DARANGEN <span>✦</span> DARANGEN <span>✦</span></p>
+        <p class="kinetic__row kinetic__row--outline" data-dir="1">INGOMA KANO SA RANAW <span>✦</span> INGOMA KANO SA RANAW</p>
+      </div>
+
+      <div class="collage wrap">
+        <figure class="collage__item c1" data-speed="0.6">
+          <div class="collage__frame"><img src="img/culture-pakaradyaan-sarimanok.jpg" alt="Colorful festival illustration of Meranaw culture, mosques, dancers and the Sarimanok" width="1920" height="1152" loading="lazy"></div>
+          <figcaption class="mono">Pakaradyaan o Sarimanok · 66th Araw ng Lanao del Sur</figcaption>
+        </figure>
+        <div class="fact c2" data-speed="-0.4">
+          <h3 class="fact__h">Darangen</h3>
+          <p>The longest surviving epic in the Philippines, and a UNESCO Masterpiece of the Oral and Intangible Heritage of Humanity.</p>
+        </div>
+        <figure class="collage__item c3" data-speed="1">
+          <div class="collage__frame"><img src="img/craftsman-lantong-pangcoga.jpg" alt="A woodcarver shaping okir patterns in Tugaya" width="1920" height="1080" loading="lazy"></div>
+          <figcaption class="mono">Woodcarvers of Tugaya · Lantong Pangcoga</figcaption>
+        </figure>
+        <figure class="collage__item c4" data-speed="-0.3">
+          <div class="collage__frame"><img src="img/highlands-madamba.jpg" alt="A pine-lined trail and wooden sign at Misty Cottage, Barangay Abaga, Balindong" width="1920" height="1081" loading="lazy"></div>
+          <figcaption class="mono">Misty Cottage, Balindong</figcaption>
+        </figure>
+        <img class="collage__agong c5" src="img/agong.png" alt="" width="433" height="577" loading="lazy" aria-hidden="true">
+        <div class="fact c6" data-speed="0.5">
+          <h3 class="fact__h">Sarimanok</h3>
+          <p>A symbol of Meranaw art, alongside okir carving, the torogan royal house, the singkil dance, langkit weaving and the brass agong.</p>
+        </div>
+        <figure class="collage__item c7" data-speed="0.8">
+          <div class="collage__frame"><img src="img/palapa.jpg" alt="Bundles of harvested scallions, from the Ranaw Tourism story Where Palapa Grows" width="1200" height="630" loading="lazy"></div>
+          <figcaption class="mono">Palapa, the highland condiment from Madamba</figcaption>
+        </figure>
+        <figure class="collage__item c8" data-speed="-0.5">
+          <div class="collage__frame"><img src="img/waterfall.jpg" alt="A waterfall pouring into a green gorge" width="1920" height="960" loading="lazy"></div>
+          <figcaption class="mono">Falls of Lanao del Sur</figcaption>
+        </figure>
+      </div>
+
+      <div class="lake">
+        <div class="lake__frame"><img src="img/lake-lanao.jpg" alt="Misty Lake Lanao with small islets" width="1920" height="1080" loading="lazy"></div>
+        <div class="lake__copy wrap">
+          <h3 class="lake__h" data-split>Lake Lanao</h3>
+          <p class="lake__p">One of the world's ancient lakes, and the heart of Ranaw.</p>
+          <div class="lake__ctas">
+            <a class="pill pill--light" href="mailto:tourismlds@gmail.com" data-magnetic><span>Plan a visit: Ranaw Tourism</span><svg class="ico"><use href="#i-arrow"/></svg></a>
+            <a class="pill pill--ghost" href="https://instagram.com/lanaodelsurtourism" rel="noopener" data-magnetic><span>@lanaodelsurtourism</span><svg class="ico"><use href="#i-arrow"/></svg></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 40 TOWNS ============ -->
+    <section id="towns" class="towns sec" data-bg="#901824" data-accent="#F0A83C" style="--bg:#901824" aria-labelledby="towns-title">
+      <div class="wrap towns__head">
+        <h2 id="towns-title" class="h2" data-split>Forty towns. One Ranaw.</h2>
+        <p class="towns__meta mono">39 municipalities + Marawi City · 1,159 barangays · 2 districts <span class="towns__drag">⟷ drag the names, tap one to find it on the map</span></p>
+      </div>
+
+      <h3 class="sr-only">The 40 local government units of Lanao del Sur</h3>
+      <div class="towns__row" tabindex="0" role="region" aria-label="Municipalities, part 1. Drag or use the arrow keys to move." data-cursor="Drag">
+        <ul class="towns__track">
+          <li>Marawi City</li><li>Amai Manabilang</li><li>Bacolod-Kalawi</li><li>Balabagan</li><li>Balindong</li><li>Bayang</li><li>Binidayan</li><li>Buadiposo-Buntong</li><li>Bubong</li><li>Butig</li><li>Calanogas</li><li>Ditsaan-Ramain</li><li>Ganassi</li><li>Kapai</li><li>Kapatagan</li><li>Lumba-Bayabao</li><li>Lumbaca-Unayan</li><li>Lumbatan</li><li>Lumbayanague</li><li>Madalum</li>
+        </ul>
+      </div>
+
+      <!-- atlas:start (generated from data/town-regions.json + data/towns.json; do not edit by hand) -->
+      <div class="atlas" id="atlas">
+        <div class="map" data-cursor="Select">
+          <img class="map__img" src="img/map-province.jpg" alt="Color-coded map of Lanao del Sur showing its 40 towns around Lake Lanao" width="1920" height="1712" loading="lazy">
+          <svg class="map__svg" viewBox="0 0 1920 1712" role="group" aria-label="Map of the 40 towns. Select a town to see a place there. Arrow keys move between towns." focusable="false">
+            <g class="map__towns">
+          <path id="town-marawi-city" class="map__town" data-town="marawi-city" data-lx="949" data-ly="434" style="--d:0.51s" tabindex="0" role="button" aria-pressed="false" aria-label="Marawi City" d="M1035 444 L979 392 L944 365 L940 365 L830 502 L823 515 L879 520 L883 514 L893 508 L900 494 L909 484 L918 485 L933 501 L939 500 L951 504 L958 499 L976 477 L981 475 L1006 476 L1021 459 L1035 448Z"/>
+          <path id="town-amai-manabilang" class="map__town" data-town="amai-manabilang" data-lx="1556" data-ly="1068" style="--d:0.89s" tabindex="0" role="button" aria-pressed="false" aria-label="Amai Manabilang" d="M1632 836 L1623 838 L1622 843 L1481 1029 L1477 1039 L1470 1044 L1438 1086 L1434 1097 L1444 1097 L1512 1160 L1515 1184 L1520 1191 L1530 1196 L1575 1196 L1580 1198 L1584 1196 L1658 1055 L1661 1043 L1669 1035 L1703 969 L1712 956 L1708 924 L1657 873 L1645 858Z"/>
+          <path id="town-bacolod-kalawi" class="map__town" data-town="bacolod-kalawi" data-lx="619" data-ly="733" style="--d:0.40s" tabindex="0" role="button" aria-pressed="false" aria-label="Bacolod-Kalawi" d="M564 681 L565 688 L598 730 L601 752 L600 762 L608 762 L622 753 L647 751 L662 740 L663 735 L659 731 L584 690 L576 681Z"/>
+          <path id="town-balabagan" class="map__town" data-town="balabagan" data-lx="618" data-ly="1367" style="--d:0.49s" tabindex="0" role="button" aria-pressed="false" aria-label="Balabagan" d="M542 1362 L547 1373 L565 1385 L584 1424 L616 1423 L632 1428 L641 1427 L653 1409 L661 1403 L684 1410 L688 1408 L691 1397 L697 1391 L709 1390 L717 1384 L748 1384 L772 1368 L780 1365 L778 1357 L743 1314 L711 1312 L648 1288 L619 1313 L579 1315 L549 1357Z"/>
+          <path id="town-balindong" class="map__town is-sel" data-town="balindong" data-lx="724" data-ly="640" style="--d:0.43s" tabindex="0" role="button" aria-pressed="true" aria-label="Balindong" d="M629 596 L629 607 L634 614 L740 705 L745 704 L762 685 L771 679 L769 674 L759 670 L758 659 L793 628 L797 619 L797 613 L634 588 L631 588Z"/>
+          <path id="town-bayang" class="map__town" data-town="bayang" data-lx="760" data-ly="1028" style="--d:0.51s" tabindex="0" role="button" aria-pressed="false" aria-label="Bayang" d="M723 854 L722 900 L726 1072 L744 1081 L755 1082 L796 1048 L790 943 L785 904 L789 892 L744 884 L741 880 L741 874 L748 867 L750 861 L742 856Z"/>
+          <path id="town-binidayan" class="map__town" data-town="binidayan" data-lx="681" data-ly="1008" style="--d:0.47s" tabindex="0" role="button" aria-pressed="false" aria-label="Binidayan" d="M669 843 L669 855 L657 914 L654 919 L651 946 L632 1036 L703 1064 L709 1069 L725 1072 L721 900 L722 853 L707 844 L698 842Z"/>
+          <path id="town-buadiposo-buntong" class="map__town" data-town="buadiposo-buntong" data-lx="1139" data-ly="537" style="--d:0.61s" tabindex="0" role="button" aria-pressed="false" aria-label="Buadiposo-Buntong" d="M1204 492 L1193 488 L1168 488 L1150 495 L1121 501 L1097 518 L1072 522 L1053 522 L1059 562 L1066 574 L1067 590 L1074 591 L1161 572 L1169 572 L1189 512 L1204 496Z"/>
+          <path id="town-bubong" class="map__town" data-town="bubong" data-lx="1319" data-ly="434" style="--d:0.68s" tabindex="0" role="button" aria-pressed="false" aria-label="Bubong" d="M1037 445 L1053 521 L1072 521 L1097 517 L1121 500 L1150 494 L1168 487 L1193 487 L1221 498 L1251 500 L1266 513 L1284 512 L1287 515 L1287 527 L1293 533 L1403 599 L1458 625 L1481 633 L1493 634 L1493 630 L1464 585 L1451 558 L1435 536 L1431 489 L1404 438 L1404 418 L1410 405 L1409 396 L1347 271 L1340 274 L1313 315 L1284 350 L1258 374 L1236 390 L1171 423 L1120 444 L1080 445 L1043 443Z"/>
+          <path id="town-butig" class="map__town" data-town="butig" data-lx="989" data-ly="1119" style="--d:0.63s" tabindex="0" role="button" aria-pressed="false" aria-label="Butig" d="M992 895 L912 958 L905 965 L904 972 L917 983 L920 994 L925 1099 L934 1124 L949 1143 L973 1165 L988 1174 L998 1175 L1008 1171 L1034 1170 L1035 1102 L1018 1083 L1007 1075 L1002 1066 L996 895Z"/>
+          <path id="town-calanogas" class="map__town" data-town="calanogas" data-lx="436" data-ly="965" style="--d:0.35s" tabindex="0" role="button" aria-pressed="false" aria-label="Calanogas" d="M420 872 L369 949 L369 971 L376 981 L376 1020 L353 1051 L346 1055 L346 1057 L352 1061 L414 1083 L438 1089 L497 989 L501 985 L505 985 L538 997 L554 976 L556 965 L549 954 L548 944 L543 938 L509 926 L505 919 L492 917 L456 904 L434 889 L429 875Z"/>
+          <path id="town-ditsaan-ramain" class="map__town" data-town="ditsaan-ramain" data-lx="1033" data-ly="530" style="--d:0.56s" tabindex="0" role="button" aria-pressed="false" aria-label="Ditsaan-Ramain" d="M1034 449 L1008 474 L1008 478 L1014 483 L1017 500 L1011 512 L1015 525 L1013 536 L1030 553 L1051 561 L1057 561 L1058 553 L1037 450Z"/>
+          <path id="town-ganassi" class="map__town" data-town="ganassi" data-lx="574" data-ly="866" style="--d:0.40s" tabindex="0" role="button" aria-pressed="false" aria-label="Ganassi" d="M465 774 L466 779 L530 861 L508 896 L512 908 L527 907 L654 918 L668 855 L668 843 L650 843 L629 838 L590 823 L577 812 L569 811 L471 774Z"/>
+          <path id="town-kapai" class="map__town" data-town="kapai" data-lx="1007" data-ly="290" style="--d:0.51s" tabindex="0" role="button" aria-pressed="false" aria-label="Kapai" d="M919 76 L911 323 L921 333 L939 357 L941 363 L985 396 L1036 444 L1043 442 L1112 444 L1132 438 L1132 313 L1129 309 L1109 297 L1099 278 L1101 153 L1053 136 L979 60Z"/>
+          <path id="town-kapatagan" class="map__town" data-town="kapatagan" data-lx="700" data-ly="1481" style="--d:0.54s" tabindex="0" role="button" aria-pressed="false" aria-label="Kapatagan" d="M783 1365 L772 1369 L748 1385 L717 1385 L709 1391 L697 1392 L692 1397 L689 1408 L684 1411 L661 1404 L654 1409 L644 1425 L639 1429 L616 1424 L588 1424 L585 1426 L609 1482 L631 1509 L631 1526 L612 1528 L609 1531 L611 1543 L626 1556 L680 1578 L684 1583 L684 1601 L666 1608 L661 1613 L660 1625 L664 1629 L686 1629 L700 1620 L715 1617 L724 1611 L745 1590 L745 1585 L735 1577 L730 1569 L730 1551 L757 1530 L778 1510 L827 1453 L830 1447 L835 1427 L825 1418Z"/>
+          <path id="town-lumba-bayabao" class="map__town" data-town="lumba-bayabao" data-lx="1226" data-ly="942" style="--d:0.71s" tabindex="0" role="button" aria-pressed="false" aria-label="Lumba-Bayabao" d="M1622 837 L1596 836 L1550 830 L1455 808 L1307 781 L1295 777 L1274 754 L1246 749 L1216 740 L1184 720 L1174 720 L1160 727 L1148 727 L1137 724 L1093 701 L1051 701 L1034 720 L1050 743 L1071 785 L1073 801 L1071 804 L1069 851 L1064 862 L1049 878 L1039 885 L1023 890 L996 891 L998 898 L1003 1066 L1008 1075 L1018 1082 L1036 1102 L1036 1283 L1049 1306 L1061 1300 L1166 1190 L1211 1149 L1328 1093 L1433 1097 L1437 1086 L1469 1044 L1476 1039 L1480 1029 L1621 843Z"/>
+          <path id="town-lumbaca-unayan" class="map__town" data-town="lumbaca-unayan" data-lx="812" data-ly="997" style="--d:0.53s" tabindex="0" role="button" aria-pressed="false" aria-label="Lumbaca-Unayan" d="M828 968 L794 984 L797 1045 L804 1043 L818 1031 L824 1029 L831 1020Z"/>
+          <path id="town-lumbatan" class="map__town" data-town="lumbatan" data-lx="829" data-ly="929" style="--d:0.52s" tabindex="0" role="button" aria-pressed="false" aria-label="Lumbatan" d="M852 886 L809 894 L790 893 L786 904 L793 982 L799 982 L828 967 L831 979 L832 1018 L840 1015 L896 971Z"/>
+          <path id="town-lumbayanague" class="map__town" data-town="lumbayanague" data-lx="909" data-ly="914" style="--d:0.56s" tabindex="0" role="button" aria-pressed="false" aria-label="Lumbayanague" d="M854 884 L855 891 L898 970 L903 971 L904 965 L912 957 L995 892 L993 888 L976 881 L961 883 L882 878Z"/>
+          <path id="town-madalum" class="map__town" data-town="madalum" data-lx="574" data-ly="736" style="--d:0.38s" tabindex="0" role="button" aria-pressed="false" aria-label="Madalum" d="M516 683 L519 692 L570 770 L580 775 L587 775 L587 765 L592 761 L599 761 L598 733 L564 688 L563 682Z"/>
+          <path id="town-madamba" class="map__town" data-town="madamba" data-lx="487" data-ly="730" style="--d:0.33s" tabindex="0" role="button" aria-pressed="false" aria-label="Madamba" d="M411 685 L417 709 L420 710 L420 719 L450 763 L450 768 L458 769 L463 773 L471 773 L574 811 L579 811 L594 796 L595 786 L590 776 L580 776 L569 770 L518 692 L515 683Z"/>
+          <path id="town-maguing" class="map__town" data-town="maguing" data-lx="1353" data-ly="688" style="--d:0.73s" tabindex="0" role="button" aria-pressed="false" aria-label="Maguing" d="M1056 697 L1057 700 L1093 700 L1137 723 L1148 726 L1160 726 L1174 719 L1184 719 L1216 739 L1246 748 L1274 753 L1295 776 L1307 780 L1455 807 L1550 829 L1596 835 L1627 836 L1630 834 L1619 806 L1593 805 L1585 801 L1562 771 L1544 752 L1540 743 L1540 724 L1550 708 L1551 702 L1539 692 L1515 680 L1515 659 L1496 635 L1485 635 L1471 631 L1403 600 L1293 534 L1286 527 L1286 515 L1284 513 L1266 514 L1254 502 L1247 500 L1226 500 L1206 494 L1190 512 L1170 572 L1171 593 L1206 653 L1202 656 L1095 656Z"/>
+          <path id="town-malabang" class="map__town" data-town="malabang" data-lx="532" data-ly="1240" style="--d:0.43s" tabindex="0" role="button" aria-pressed="false" aria-label="Malabang" d="M456 1100 L443 1207 L437 1215 L446 1231 L459 1244 L503 1302 L539 1360 L543 1361 L548 1357 L579 1314 L619 1312 L644 1290 L645 1286 L616 1251 L603 1241 L599 1228 L542 1153 L507 1133 L480 1107Z"/>
+          <path id="town-marantao" class="map__town" data-town="marantao" data-lx="688" data-ly="546" style="--d:0.40s" tabindex="0" role="button" aria-pressed="false" aria-label="Marantao" d="M615 494 L615 499 L636 517 L636 548 L632 587 L798 612 L800 607 L810 600 L813 586 L820 574 L842 562 L860 543 L872 539 L878 527 L878 521 L832 518 L822 515 L767 514 L656 489 L645 484 L622 488Z"/>
+          <path id="town-marogong" class="map__town" data-town="marogong" data-lx="715" data-ly="1196" style="--d:0.51s" tabindex="0" role="button" aria-pressed="false" aria-label="Marogong" d="M544 1153 L545 1158 L600 1228 L604 1241 L617 1251 L646 1287 L711 1311 L743 1313 L832 1424 L837 1425 L871 1389 L822 1260 L822 1229 L825 1224 L825 1218 L822 1213 L824 1030 L818 1032 L799 1046 L755 1083 L747 1083 L726 1073 L709 1070 L688 1092 L680 1095 L664 1094 L655 1100 L635 1102 L623 1120 L562 1142Z"/>
+          <path id="town-masiu" class="map__town" data-town="masiu" data-lx="995" data-ly="848" style="--d:0.59s" tabindex="0" role="button" aria-pressed="false" aria-label="Masiu" d="M950 800 L949 816 L953 842 L962 853 L966 864 L974 873 L977 881 L995 889 L1023 889 L1039 884 L1055 871 L1055 867 L1036 845 L1026 838 L1023 830 L994 797 L983 797 L974 793 L966 793Z"/>
+          <path id="town-mulondo" class="map__town" data-town="mulondo" data-lx="1138" data-ly="617" style="--d:0.62s" tabindex="0" role="button" aria-pressed="false" aria-label="Mulondo" d="M1204 649 L1170 593 L1169 573 L1161 573 L1079 591 L1066 592 L1058 610 L1057 619 L1053 624 L1015 628 L1011 631 L1005 644 L1000 649 L1000 653 L1002 655 L1091 656 L1204 654Z"/>
+          <path id="town-pagayawan" class="map__town" data-town="pagayawan" data-lx="601" data-ly="960" style="--d:0.42s" tabindex="0" role="button" aria-pressed="false" aria-label="Pagayawan" d="M513 909 L512 915 L506 918 L508 924 L543 937 L549 944 L550 954 L557 965 L555 976 L540 994 L539 998 L623 1033 L631 1034 L650 946 L653 920 L527 908Z"/>
+          <path id="town-piagapo" class="map__town" data-town="piagapo" data-lx="733" data-ly="461" style="--d:0.41s" tabindex="0" role="button" aria-pressed="false" aria-label="Piagapo" d="M794 514 L794 510 L777 481 L776 407 L732 411 L720 416 L703 429 L658 437 L654 441 L651 448 L648 474 L645 480 L647 485 L767 513Z"/>
+          <path id="town-picong" class="map__town" data-town="picong" data-lx="372" data-ly="1124" style="--d:0.34s" tabindex="0" role="button" aria-pressed="false" aria-label="Picong" d="M16 1053 L16 1058 L27 1063 L39 1065 L84 1064 L88 1066 L130 1068 L139 1063 L164 1063 L193 1080 L234 1082 L315 1125 L322 1134 L327 1159 L336 1171 L360 1178 L373 1178 L388 1173 L404 1173 L415 1186 L426 1192 L436 1212 L442 1207 L454 1099 L438 1090 L432 1090 L352 1062 L344 1055 L326 1053 L65 971 L60 971 L60 1006 L58 1010Z"/>
+          <path id="town-poona-bayabao" class="map__town" data-town="poona-bayabao" data-lx="1030" data-ly="784" style="--d:0.60s" tabindex="0" role="button" aria-pressed="false" aria-label="Poona Bayabao" d="M1043 737 L992 763 L991 770 L994 778 L994 796 L1024 830 L1027 838 L1032 840 L1049 860 L1058 867 L1063 862 L1069 847 L1070 804 L1072 799 L1070 785 L1049 743Z"/>
+          <path id="town-pualas" class="map__town" data-town="pualas" data-lx="470" data-ly="829" style="--d:0.34s" tabindex="0" role="button" aria-pressed="false" aria-label="Pualas" d="M450 769 L443 832 L441 833 L438 846 L422 871 L431 874 L458 854 L482 858 L489 861 L499 873 L496 889 L508 895 L528 864 L528 859 L468 783 L464 774 L458 770Z"/>
+          <path id="town-saguiaran" class="map__town" data-town="saguiaran" data-lx="820" data-ly="445" style="--d:0.45s" tabindex="0" role="button" aria-pressed="false" aria-label="Saguiaran" d="M912 324 L908 324 L849 393 L848 401 L778 407 L778 481 L797 514 L819 515 L822 513 L940 364 L938 357Z"/>
+          <path id="town-sultan-dumalondong" class="map__town" data-town="sultan-dumalondong" data-lx="923" data-ly="1249" style="--d:0.62s" tabindex="0" role="button" aria-pressed="false" aria-label="Sultan Dumalondong" d="M900 971 L893 973 L840 1016 L833 1019 L825 1028 L823 1213 L827 1221 L823 1229 L823 1260 L871 1386 L874 1386 L897 1367 L918 1355 L949 1345 L1000 1323 L1048 1308 L1035 1283 L1035 1172 L1008 1172 L998 1176 L988 1175 L977 1169 L960 1155 L936 1129 L924 1099 L919 994 L916 983Z"/>
+          <path id="town-tagoloan-ii" class="map__town" data-town="tagoloan-ii" data-lx="1217" data-ly="287" style="--d:0.61s" tabindex="0" role="button" aria-pressed="false" aria-label="Tagoloan II" d="M1102 154 L1100 278 L1110 297 L1129 308 L1133 313 L1133 436 L1138 436 L1171 422 L1236 389 L1258 373 L1299 332 L1345 267 L1340 256 L1340 239 L1329 233 L1234 196Z"/>
+          <path id="town-tamparan" class="map__town" data-town="tamparan" data-lx="1005" data-ly="729" style="--d:0.58s" tabindex="0" role="button" aria-pressed="false" aria-label="Tamparan" d="M981 693 L982 715 L978 724 L977 736 L985 742 L989 762 L997 761 L1043 736 L1033 719 L1019 709 L988 694Z"/>
+          <path id="town-taraka" class="map__town" data-town="taraka" data-lx="1030" data-ly="683" style="--d:0.58s" tabindex="0" role="button" aria-pressed="false" aria-label="Taraka" d="M982 692 L999 698 L1019 708 L1028 716 L1034 717 L1090 661 L1090 656 L1002 656 L996 653 L985 660 L981 675Z"/>
+          <path id="town-tubaran" class="map__town" data-town="tubaran" data-lx="545" data-ly="1075" style="--d:0.41s" tabindex="0" role="button" aria-pressed="false" aria-label="Tubaran" d="M439 1090 L455 1099 L461 1099 L480 1106 L507 1132 L535 1149 L544 1152 L562 1141 L623 1119 L635 1101 L655 1099 L664 1093 L680 1094 L688 1091 L707 1072 L707 1068 L636 1039 L631 1035 L623 1034 L555 1007 L538 998 L501 986 L440 1085Z"/>
+          <path id="town-tugaya" class="map__town" data-town="tugaya" data-lx="641" data-ly="674" style="--d:0.40s" tabindex="0" role="button" aria-pressed="false" aria-label="Tugaya" d="M578 680 L579 685 L652 726 L663 734 L681 726 L702 709 L711 709 L724 714 L730 714 L739 708 L739 705 L634 615 L629 608 L626 608 L615 638 L605 655 L593 669Z"/>
+          <path id="town-wao" class="map__town" data-town="wao" data-lx="1711" data-ly="1100" style="--d:0.96s" tabindex="0" role="button" aria-pressed="false" aria-label="Wao" d="M1712 957 L1670 1035 L1662 1043 L1659 1055 L1587 1190 L1584 1200 L1595 1211 L1608 1210 L1628 1200 L1668 1170 L1682 1164 L1700 1164 L1739 1178 L1797 1204 L1807 1204 L1818 1198 L1835 1198 L1841 1204 L1845 1215 L1849 1219 L1864 1223 L1887 1225 L1888 1216 L1882 1200 L1871 1192 L1840 1177 L1824 1158 L1813 1152 L1809 1147 L1797 1093 L1783 1090 L1775 1084 L1774 1061 L1757 1052 L1750 1043 L1747 1031 L1747 1014 L1758 1001 L1758 994 L1753 984 L1738 969Z"/>
+            </g>
+            <path class="map__sel" d="M629 596 L629 607 L634 614 L740 705 L745 704 L762 685 L771 679 L769 674 L759 670 L758 659 L793 628 L797 619 L797 613 L634 588 L631 588Z" pathLength="1" aria-hidden="true"/>
+            <path class="map__hl" d="" aria-hidden="true"/>
+            <g class="map__pin" aria-hidden="true" style="transform:translate(724px,640px)"><g class="map__pin-s"><rect class="map__pin-ring" x="-15" y="-15" width="30" height="30" transform="rotate(45)"/><rect class="map__pin-core" x="-6" y="-6" width="12" height="12" transform="rotate(45)"/></g></g>
+          </svg>
+          <div class="map__tip" aria-hidden="true"><span></span></div>
+        </div>
+
+        <aside class="spot" id="spot" aria-label="Selected town">
+          <div class="spot__media">
+            <div class="spot__layer is-in"><img src="img/towns/balindong.jpg" alt="Misty Cottage, Barangay Abaga, Balindong" width="1280" height="800" loading="lazy"></div>
+          </div>
+          <div class="spot__live" aria-live="polite" aria-atomic="true">
+            <div class="spot__body">
+              <h3 class="spot__name">Balindong</h3>
+              <p class="spot__title">Misty Cottage, Barangay Abaga</p>
+              <p class="spot__cap">Misty Cottage on the slopes of Barangay Abaga, Balindong. In the late afternoon, fog rises off Lake Lanao and drifts through the cabins.</p>
+              <p class="spot__src mono">Source: <a href="https://lanaodelsur.gov.ph/she-spent-years-writing-marawis-plans-the-tourism-page-was-always-empty/" target="_blank" rel="noopener">lanaodelsur.gov.ph</a></p>
+            </div>
+          </div>
+          <div class="spot__nav">
+            <button class="spot__btn" type="button" data-step="-1" aria-label="Previous town"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.2"/></svg></button>
+            <span class="spot__count mono" aria-hidden="true">05 / 40</span>
+            <button class="spot__btn" type="button" data-step="1" aria-label="Next town"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.2"/></svg></button>
+            <button class="spot__btn spot__close" type="button" aria-label="Close the place card"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2.2"/></svg></button>
+          </div>
+        </aside>
+      </div>
+      <script type="application/json" id="towns-data">{"order":["marawi-city","amai-manabilang","bacolod-kalawi","balabagan","balindong","bayang","binidayan","buadiposo-buntong","bubong","butig","calanogas","ditsaan-ramain","ganassi","kapai","kapatagan","lumba-bayabao","lumbaca-unayan","lumbatan","lumbayanague","madalum","madamba","maguing","malabang","marantao","marogong","masiu","mulondo","pagayawan","piagapo","picong","poona-bayabao","pualas","saguiaran","sultan-dumalondong","tagoloan-ii","tamparan","taraka","tubaran","tugaya","wao"],"def":"balindong","towns":{"marawi-city":{"name":"Marawi City","spot":"Provincial Capitol, Marawi City","caption":"The Provincial Capitol in Marawi City, seat of the Provincial Government of Lanao del Sur.","photo":"img/towns/marawi-city.jpg","source":"https://lanaodelsur.gov.ph/wp-content/uploads/2023/11/DSC09484adasdasdsa.jpg"},"amai-manabilang":{"name":"Amai Manabilang","spot":"Coffee growers' training","caption":"Local coffee growers trained in coffee green grading, cupping and sensory evaluation in Amai Manabilang in June 2025.","photo":null,"source":"https://lanaodelsur.gov.ph/%f0%9d%97%a3%f0%9d%97%9f%f0%9d%97%9a%f0%9d%97%a8-%f0%9d%97%a2%f0%9d%97%a3%f0%9d%97%94%f0%9d%97%b4-%f0%9d%97%9d%f0%9d%97%a2%f0%9d%97%9c%f0%9d%97%a1%f0%9d%97%a6-%f0%9d%97%96%f0%9d%97%a2%f0%9d%97%99/"},"bacolod-kalawi":{"name":"Bacolod-Kalawi","spot":"Lake Lanao","caption":"Bacolod-Kalawi is one of the municipalities surrounding Lake Lanao, and is known for balud weaving.","photo":"img/towns/bacolod-kalawi.jpg","source":"https://lanaodelsur.gov.ph/provincial-government-of-lanao-del-sur-commits-support-to-lake-lanao-conservation-research/"},"balabagan":{"name":"Balabagan","spot":"Rabies vaccination drive","caption":"A rabies information drive and free vaccination for pet dogs and cats by the Provincial Veterinary Office in Balabagan, held for Rabies Awareness Month.","photo":"img/towns/balabagan.jpg","source":"https://lanaodelsur.gov.ph/%f0%9d%97%a3%f0%9d%97%ae%f0%9d%98%81%f0%9d%98%82%f0%9d%97%b9%f0%9d%97%bc%f0%9d%98%86-%f0%9d%97%ae%f0%9d%97%bb%f0%9d%97%b4-%f0%9d%97%9e%f0%9d%97%ae%f0%9d%97%ba%f0%9d%97%bd%f0%9d%97%ae%f0%9d%97%bb/"},"balindong":{"name":"Balindong","spot":"Misty Cottage, Barangay Abaga","caption":"Misty Cottage on the slopes of Barangay Abaga, Balindong. In the late afternoon, fog rises off Lake Lanao and drifts through the cabins.","photo":"img/towns/balindong.jpg","source":"https://lanaodelsur.gov.ph/she-spent-years-writing-marawis-plans-the-tourism-page-was-always-empty/"},"bayang":{"name":"Bayang","spot":"Bayang","caption":"Bayang is one of the 39 municipalities of Lanao del Sur.","photo":null,"source":null},"binidayan":{"name":"Binidayan","spot":"Lake Lanao","caption":"Binidayan: One of the municipalities surrounding Lake Lanao, where an MSU study to conserve the lake's endemic fish has scheduled fieldwork.","photo":"img/towns/binidayan.jpg","source":"https://lanaodelsur.gov.ph/provincial-government-of-lanao-del-sur-commits-support-to-lake-lanao-conservation-research/"},"buadiposo-buntong":{"name":"Buadiposo-Buntong","spot":"Mat weaving","caption":"Buadiposo-Buntong is known across the province for its mat weaving.","photo":null,"source":"https://lanaodelsur.gov.ph/lanao-del-sur-went-from-64-poverty-to-3-heres-what-changed/"},"bubong":{"name":"Bubong","spot":"Rice farms of Bubong","caption":"Rice farmers from five barangays trained in PalayCheck and smart farming under the MKRA program in Barangay Bansayan, Bubong.","photo":null,"source":"https://lanaodelsur.gov.ph/another-batch-of-rice-farmers-trained-on-smart-farming-under-mkra-program-in-bubong/"},"butig":{"name":"Butig","spot":"Rice fields of Barangay Poktan","caption":"Rice farmers in Barangay Poktan, Butig, at an MKRA rice production training.","photo":"img/towns/butig.jpg","source":"https://lanaodelsur.gov.ph/training-on-rice-production-empowers-50-farmers-in-butig/"},"calanogas":{"name":"Calanogas","spot":"Calanogas","caption":"Calanogas is one of the 39 municipalities of Lanao del Sur.","photo":null,"source":null},"ditsaan-ramain":{"name":"Ditsaan-Ramain","spot":"Fertilizer distribution for rice farmers","caption":"A farmer carries a sack of fertilizer during a distribution for 248 validated rice farmers from 24 barangays of Ditsaan-Ramain.","photo":"img/towns/ditsaan-ramain.jpg","source":"https://lanaodelsur.gov.ph/fertilizer-distribution-for-validated-rice-farmers-of-ditsaan-ramain-marks-farmers-and-fisherfolks-month/"},"ganassi":{"name":"Ganassi","spot":"Lake Lanao","caption":"Ganassi: One of the municipalities surrounding Lake Lanao, where an MSU study to conserve the lake's endemic fish has scheduled fieldwork.","photo":"img/towns/ganassi.jpg","source":"https://lanaodelsur.gov.ph/provincial-government-of-lanao-del-sur-commits-support-to-lake-lanao-conservation-research/"},"kapai":{"name":"Kapai","spot":"Kapai","caption":"Kapai is one of the 39 municipalities of Lanao del Sur.","photo":null,"source":null},"kapatagan":{"name":"Kapatagan","spot":"Kapatagan","caption":"Kapatagan is one of the 39 municipalities of Lanao del Sur.","photo":null,"source":null},"lumba-bayabao":{"name":"Lumba-Bayabao","spot":"Rice production training, Barangay Dialongana","caption":"Farmers at an MKRA rice production training in Barangay Dialongana, Lumba-Bayabao.","photo":"img/towns/lumba-bayabao.jpg","source":"https://lanaodelsur.gov.ph/lumba-bayabao-farmers-participate-in-rice-production-training-under-mkra/"},"lumbaca-unayan":{"name":"Lumbaca-Unayan","spot":"Lumbaca-Unayan","caption":"Lumbaca-Unayan is one of the 39 municipalities of Lanao del Sur.","photo":null,"source":null},"lumbatan":{"name":"Lumbatan","spot":"Lake Lanao shore","caption":"Lumbatan: One of the municipalities surrounding Lake Lanao, where an MSU study to conserve the lake's endemic fish has scheduled fieldwork.","photo":null,"source":"https://lanaodelsur.gov.ph/provincial-government-of-lanao-del-sur-commits-support-to-lake-lanao-conservation-research/"},"lumbayanague":{"name":"Lumbayanague","spot":"Lumbayanague","caption":"Lumbayanague is one of the 39 municipalities of Lanao del Sur.","photo":null,"source":null},"madalum":{"name":"Madalum","spot":"Lake Lanao shore","caption":"Madalum: One of the municipalities surrounding Lake Lanao, where an MSU study to conserve the lake's endemic fish has scheduled fieldwork.","photo":null,"source":"https://lanaodelsur.gov.ph/provincial-government-of-lanao-del-sur-commits-support-to-lake-lanao-conservation-research/"},"madamba":{"name":"Madamba","spot":"The highlands of Madamba","caption":"In the cool highlands of Madamba, farmers grow the sakurab that becomes palapa, the Meranaw table's favorite relish.","photo":null,"source":"https://lanaodelsur.gov.ph/palapa-from-the-highlands-of-madamba/"},"maguing":{"name":"Maguing","spot":"Maguing","caption":"Maguing is one of the 39 municipalities of Lanao del Sur.","photo":null,"source":null},"malabang":{"name":"Malabang","spot":"Malabang","caption":"Malabang is one of the 39 municipalities of Lanao del Sur.","photo":null,"source":null},"marantao":{"name":"Marantao","spot":"Lake Lanao","caption":"Marantao is one of the municipalities surrounding Lake Lanao, and its lakub containers are among the province's crafts.","photo":"img/towns/marantao.jpg","source":"https://lanaodelsur.gov.ph/provincial-government-of-lanao-del-sur-commits-support-to-lake-lanao-conservation-research/"},"marogong":{"name":"Marogong","spot":"Marogong","caption":"Marogong is one of the 39 municipalities of Lanao del Sur.","photo":null,"source":null},"masiu":{"name":"Masiu","spot":"Fish farms of Masiu","caption":"A fish farm visited during a training for 30 Masiu fish farmers on pond management, held in Barangay Alip Lalabuan.","photo":"img/towns/masiu.jpg","source":"https://lanaodelsur.gov.ph/masiu-fish-farmers-trained-on-enhancing-fish-farm-productivity/"},"mulondo":{"name":"Mulondo","spot":"Mulondo","caption":"Mulondo is one of the 39 municipalities of Lanao del Sur.","photo":null,"source":null},"pagayawan":{"name":"Pagayawan","spot":"Pagayawan","caption":"Pagayawan is one of the 39 municipalities of Lanao del Sur.","photo":null,"source":null},"piagapo":{"name":"Piagapo","spot":"Strawberry farm, Barangay Gacap","caption":"Strawberry beds in Barangay Gacap, Piagapo, a program of the municipal government with the MSU College of Agriculture.","photo":"img/towns/piagapo.jpg","source":"https://lanaodelsur.gov.ph/the-municipal-government-of-piagapo-has-recently-harvested-strawberries-in-barangay-gacap-from-a-program-they-jointly-implemented-with-the-mindanao-state-university/"},"picong":{"name":"Picong","spot":"Barangay Maladig","caption":"Residents of Barangay Maladig, Picong, at a free rabies vaccination drive held by the Provincial Veterinary Office on March 12, 2025.","photo":"img/towns/picong.jpg","source":"https://lanaodelsur.gov.ph/%f0%9d%97%a3%f0%9d%97%ae%f0%9d%98%81%f0%9d%98%82%f0%9d%97%b9%f0%9d%97%bc%f0%9d%98%86-%f0%9d%97%ae%f0%9d%97%bb%f0%9d%97%b4-%f0%9d%97%a5%f0%9d%97%ae%f0%9d%97%af%f0%9d%97%b6%f0%9d%97%b2%f0%9d%98%80/"},"poona-bayabao":{"name":"Poona Bayabao","spot":"Poona Bayabao","caption":"Poona Bayabao is one of the 39 municipalities of Lanao del Sur.","photo":null,"source":null},"pualas":{"name":"Pualas","spot":"Landap weaving","caption":"Pualas is known across the province for landap weaving.","photo":null,"source":"https://lanaodelsur.gov.ph/lanao-del-sur-went-from-64-poverty-to-3-heres-what-changed/"},"saguiaran":{"name":"Saguiaran","spot":"Saguiaran","caption":"Saguiaran is one of the 39 municipalities of Lanao del Sur.","photo":null,"source":null},"sultan-dumalondong":{"name":"Sultan Dumalondong","spot":"Sultan Dumalondong","caption":"Sultan Dumalondong is one of the 39 municipalities of Lanao del Sur.","photo":null,"source":null},"tagoloan-ii":{"name":"Tagoloan II","spot":"Tagoloan II","caption":"Tagoloan II is one of the 39 municipalities of Lanao del Sur.","photo":null,"source":null},"tamparan":{"name":"Tamparan","spot":"Fertilizer distribution for Tamparan farmers","caption":"Rice farmers from six barangays of Tamparan gather for a fertilizer distribution under the MKRA program.","photo":"img/towns/tamparan.jpg","source":"https://lanaodelsur.gov.ph/%f0%9d%97%99%f0%9d%97%98%f0%9d%97%a5%f0%9d%97%a7%f0%9d%97%9c%f0%9d%97%9f%f0%9d%97%9c%f0%9d%97%ad%f0%9d%97%98%f0%9d%97%a5-%f0%9d%97%a6%f0%9d%97%a8%f0%9d%97%a3%f0%9d%97%a3%f0%9d%97%a2%f0%9d%97%a5/"},"taraka":{"name":"Taraka","spot":"Modern Rice Production Techno-Demo Farm","caption":"The Modern Rice Production Technology Demonstration Farm in Taraka, worked by the Taraka Modern Farmers Producer Cooperative.","photo":"img/towns/taraka.jpg","source":"https://lanaodelsur.gov.ph/%f0%9d%97%a6%f0%9d%97%a8%f0%9d%97%96%f0%9d%97%96%f0%9d%97%98%f0%9d%97%a6%f0%9d%97%a6-%f0%9d%97%9c%f0%9d%97%a1-%f0%9d%97%a7%f0%9d%97%9b%f0%9d%97%98-%f0%9d%97%99%f0%9d%97%9c%f0%9d%97%98%f0%9d%97%9f/"},"tubaran":{"name":"Tubaran","spot":"Tubaran","caption":"Tubaran is one of the 39 municipalities of Lanao del Sur.","photo":null,"source":null},"tugaya":{"name":"Tugaya","spot":"Lantong Pangcoga's woodcarving workshop","caption":"A carver at Lantong Pangcoga's workshop in Tugaya, on the western shore of Lake Lanao, where okir is traced and carved into wood.","photo":"img/towns/tugaya.jpg","source":"https://lanaodelsur.gov.ph/lanao-del-sur-went-from-64-poverty-to-3-heres-what-changed/"},"wao":{"name":"Wao","spot":"The cool mountain town of Wao","caption":"Wao welcomed 135,551 visitors in 2025, second only to Butig, for its cool mountain climate and its inns and resorts.","photo":null,"source":"https://lanaodelsur.gov.ph/we-no-longer-hesitate-when-asked-where-we-come-from/"}}}</script>
+      <!-- atlas:end -->
+
+      <div class="towns__row" tabindex="0" role="region" aria-label="Municipalities, part 2. Drag or use the arrow keys to move." data-cursor="Drag">
+        <ul class="towns__track">
+          <li>Madamba</li><li>Maguing</li><li>Malabang</li><li>Marantao</li><li>Marogong</li><li>Masiu</li><li>Mulondo</li><li>Pagayawan</li><li>Piagapo</li><li>Picong</li><li>Poona Bayabao</li><li>Pualas</li><li>Saguiaran</li><li>Sultan Dumalondong</li><li>Tagoloan II</li><li>Tamparan</li><li>Taraka</li><li>Tubaran</li><li>Tugaya</li><li>Wao</li>
+        </ul>
+      </div>
+    </section>
+
+    <div class="ribbon ribbon--tilt-r" aria-hidden="true">
+      <div class="ribbon__track" data-tapestry="crimson"></div>
+    </div>
+
+    <!-- ============ CONTACT ============ -->
+    <section id="contact" class="contact sec" data-bg="#0C489C" data-accent="#E46024" style="--bg:#0C489C" aria-labelledby="contact-title">
+      <div class="wrap">
+        <h2 id="contact-title" class="contact__h" data-split>Let's soar, together.</h2>
+
+        <div class="contact__lead">
+          <span class="contact__avatar"><img src="img/governor-portrait-smile.jpg" alt="Governor Adiong" width="1280" height="854" loading="lazy"></span>
+          <p>Write, call, or visit the Office of the Governor at the New Capitol Complex in Marawi City.</p>
+          <p class="status mono"><span class="status__dot"></span><span data-open-status>Mon–Fri, 8am–5pm</span> · <time data-clock>--:--:--</time> PHT</p>
+          <a class="burst-btn" href="mailto:plgu.lds@gmail.com" data-magnetic="0.45"><span>Email the<br>Capitol</span></a>
+        </div>
+
+        <dl class="contact__list">
+          <div class="contact__row" data-reveal>
+            <dt class="mono">Governor's Office</dt>
+            <dd><a href="mailto:plgu.lds@gmail.com">plgu.lds@gmail.com <svg class="ico"><use href="#i-arrow"/></svg></a><a href="tel:+639079551205">+63 907 955 1205 <svg class="ico"><use href="#i-arrow"/></svg></a></dd>
+          </div>
+          <div class="contact__row" data-reveal>
+            <dt class="mono">Ranaw Tourism</dt>
+            <dd><a href="mailto:tourismlds@gmail.com">tourismlds@gmail.com <svg class="ico"><use href="#i-arrow"/></svg></a><a href="tel:+639189798998">0918 979 8998 <svg class="ico"><use href="#i-arrow"/></svg></a></dd>
+          </div>
+          <div class="contact__row" data-reveal>
+            <dt class="mono">Visit</dt>
+            <dd><span>New Capitol Complex, Marawi City</span><span class="dim">Monday–Friday, 8am–5pm</span></dd>
+          </div>
+          <div class="contact__row" data-reveal>
+            <dt class="mono">Follow</dt>
+            <dd><a href="https://facebook.com/PIO.LanaoDelSur" rel="noopener">Facebook · PIO.LanaoDelSur <svg class="ico"><use href="#i-arrow"/></svg></a><a href="https://instagram.com/lanaodelsurtourism" rel="noopener">Instagram · lanaodelsurtourism <svg class="ico"><use href="#i-arrow"/></svg></a></dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer sec" data-bg="#0B0B0F" data-accent="#F0A83C" style="--bg:#0B0B0F">
+    <div class="wrap footer__top">
+      <div class="footer__brand">
+        <img src="img/seal.png" alt="Seal of the Province of Lanao del Sur" width="64" height="64" loading="lazy">
+        <p><b>Provincial Government of Lanao del Sur</b><br><span class="dim">New Capitol Complex, Marawi City · BARMM</span></p>
+      </div>
+      <nav class="footer__links" aria-label="Transparency and compliance">
+        <a href="https://lanaodelsur.gov.ph/" rel="noopener">Transparency</a>
+        <a href="https://lanaodelsur.gov.ph/" rel="noopener">Bids &amp; Awards</a>
+        <a href="https://lanaodelsur.gov.ph/" rel="noopener">Citizen's Charter</a>
+        <a href="https://lanaodelsur.gov.ph/" rel="noopener">Issuances</a>
+      </nav>
+      <ul class="footer__badges mono" aria-label="Compliance">
+        <li>Transparency Seal</li>
+        <li>FOI · Freedom of Information</li>
+        <li>ARTA · Anti-Red Tape</li>
+      </ul>
+    </div>
+    <div class="footer__giant" aria-hidden="true">
+      <span class="footer__word" data-fit><span data-tapestry-fill="#2466CC" style="--c:#2466CC">S</span><span data-tapestry-fill="#0C789C" style="--c:#0C789C">O</span><span data-tapestry-fill="#E46024" style="--c:#E46024">A</span><span data-tapestry-fill="#B41830" style="--c:#B41830">R</span></span>
+    </div>
+    <div class="wrap footer__base mono">
+      <span>© Provincial Government of Lanao del Sur</span>
+      <span>Uniting for Progress, Serving with Pride.</span>
+      <a href="https://www.gov.ph" rel="noopener">GOVPH · Republic of the Philippines</a>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <div class="cursor" aria-hidden="true" hidden><div class="cursor__blob"></div><div class="cursor__label"></div></div>
+  <div class="concept-tag mono" aria-hidden="true">Concept 3 · SOAR</div>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.3.4/dist/lenis.min.js"></script>
+  <script src="tapestry.js?v=5"></script>
+  <script src="main.js?v=5"></script>
+</body>
+</html>
